@@ -1,0 +1,54 @@
+Son 5 principios orientado a objetos cuya finalidad es la finalidad de crear sistemas que sean faciles de entender, mantener, probar y extender. 
+
+
+Principio de responsabilidad unica: Este principio dice que un un objeto solo debe tener una sola razon para cambiar, osea debe cumplir con una única responsabilidad o tarea. En este caso debe realizar una función.
+
+Principio de abierto/cerrado: Este dice una clase esta abierto a implementaciones nuevas pero esta cerrado a cualquier cambio o modificación. 
+Lo usamos cuando creaemos una funcionalidad cambiará o crecerá.
+
+Principio de sustitución de liskov
+Este nos dice que las subclases debe poder sustituir a las clases padres sin alterar el comportamiento esperado. Es una guia para aplicar buen polimorfismo. 
+
+Principio de segregación de interfaces 
+Este nos habla que una clase no debe ser obligada a depender de metodos que no utiliza. Es mejor tener muchas intefaceess pequeñas y especificas. 
+
+Principio de inversión de dependencias 
+Este nos dice que los módulos de alto nivel no deben depender de de los módulos de bajo de nivel sino de abstracciones (interfaces). Es abstracciones actúan como un contrato, donde el cliente pide algo, no sabe como lo va obtener pero 
+
+
+Patrones
+Factory Method
+Este define una interfaz para crear un objeto, pero deja que las subclases decidan que clases instancias. Creamos objetos sin especificar la clase exacta, osea desacopla el codigo de las creación.
+
+Abtrasct Factory 
+Este define una interfaz para poder crear una familia de objetos relacionados o dependientes sin especificar sus clases concretas. 
+
+Builder 
+Este permite construir objetos concretos paso a paso. Este separa la construcción de un objeto complejo de las representación final, lo que permite crear el mismo objeto con diferentes representaciones. 
+
+Prototype
+Este permite crear objetos copiando la instancia existente. En lugar de crear el objeto desde 0,  desplega la lógica de instanciación del objeto propio.
+
+Singleton 
+Es una patrón que garantiza que una clase tenga una sola instancia en toda la aplicación, y proporciona un punto de acceso global a dicha instancia. Tiene un constructor privado, instancia estática privada. Vioalación de S de SOLID. 
+
+Bridge 
+Este desacopla una abstracicción de sus implementación para que los dos puedan variar de forma independiente. Cuando quiero cambiar implementaciones sin alterar las clases bases. 
+
+Decorator
+Agrega funcionalidad a un objeto dinámicamente, sin modificar su estructura. Este envuelve un objeto original en una seria de objetos decoradres que comparten la misma interfaz.
+
+Composite
+Permite componer objetos en estructuras de árbol para representar jerarquías de "parte-todo". Osea permite tratar objetos individuales y compuesto de manera uniforme.
+
+Adapter
+Convierte la intefaz de una clase en otra que el cliente espera. Permite que dos interfaces imcompatibles puedan colaborar.
+
+Facade 
+Proporciona una interfaz simple a una conjunto de subsitemas complejos. 
+
+
+
+
+
+
